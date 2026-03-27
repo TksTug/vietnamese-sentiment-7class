@@ -1,0 +1,40 @@
+# Models (các file lớn)
+models/
+
+# Data files (dữ liệu lớn)
+data/
+
+# Logs
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pickle files
+*.pkl
+
+# Debug files
+debug_cleaned.csv
